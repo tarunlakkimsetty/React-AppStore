@@ -1,0 +1,22 @@
+/* Write your CSS here */
+.image {
+  height: 80px;
+  width: 80px;
+  margin: 15px;
+}
+.paragraph {
+  margin: 15px;
+}
+.app-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+@media screen and (max-width: 576px) {
+  .image {
+    height: 40px;
+    width: 40px;
+    margin: 5px;
+  }
+}

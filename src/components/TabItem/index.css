@@ -1,0 +1,22 @@
+.tab-active {
+  color: blue;
+  text-decoration: underline;
+  margin: 5px;
+  padding: 5px;
+}
+.tab {
+  margin: 5px;
+  padding: 5px;
+}
+@media screen and (max-width: 576px) {
+  .tab {
+    margin: 5px;
+    padding: 5px;
+  }
+  .tab-active {
+    color: blue;
+    text-decoration: underline;
+    margin: 5px;
+    padding: 5px;
+  }
+}
